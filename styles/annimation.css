@@ -1,0 +1,86 @@
+@keyframes appear{
+   from{
+    scale: 0.7;
+    opacity: 0.5;
+   } 
+
+   to{
+    scale: 1;
+    opacity: 1;
+   }
+
+}
+
+
+
+.home-content p{
+    animation: appear 1s linear;
+}
+
+.home-content h1{
+    animation: appear 1s linear;
+}
+
+.btn-con{
+    animation: appear 1.3s linear;
+    margin: 2rem 0px; 
+}
+
+
+/*landing page*/
+#landing-about-flex{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0 cover 40%;
+}
+
+.landing-about-box1{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0 cover 40%;
+}
+
+
+.landing-about-box2{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0 cover 40%;
+}
+
+
+
+/* about*/
+
+.about-box1{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0 cover 30%;  
+}
+
+.about-box2{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0 cover 25%;
+ }
+
+
+ .cards{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0 cover 30%;  
+ }
+
+ .forms-con{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0 cover 25%;
+ }
+
+ .map-con{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0 cover 30%;   
+ }
+
+
+
